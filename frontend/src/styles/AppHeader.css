@@ -1,0 +1,31 @@
+.app-header {
+  padding: 1.75rem 1.75rem 1.25rem;
+  border-bottom: 1px solid rgba(130, 150, 200, 0.18);
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(249, 244, 255, 0.92)),
+    linear-gradient(90deg, rgba(186, 224, 255, 0.35), rgba(255, 206, 229, 0.32));
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b78a5;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.05;
+  color: #2b3350;
+}
+
+.subtitle {
+  margin: 0.55rem 0 0;
+  max-width: 34rem;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: #53607f;
+}

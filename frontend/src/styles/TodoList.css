@@ -1,0 +1,41 @@
+.todo-list {
+  padding: 1.25rem 1.5rem 1.75rem;
+}
+
+.list-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.list-meta p {
+  margin: 0;
+  color: #5d6988;
+  line-height: 1.55;
+}
+
+.count-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid rgba(111, 131, 189, 0.18);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(229, 243, 255, 0.96), rgba(255, 231, 242, 0.96));
+  color: #42506f;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin: 0.65rem 0;
+}

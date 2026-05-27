@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(181, 214, 255, 0.28), transparent 36%),
+    radial-gradient(circle at 85% 15%, rgba(255, 198, 224, 0.30), transparent 32%),
+    linear-gradient(180deg, #fdfcff 0%, #f8fbff 46%, #ffffff 100%);
+  color: #273044;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: transparent;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
+  position: relative;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.app-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 46rem);
+  overflow: hidden;
+  border: 1px solid rgba(128, 150, 201, 0.18);
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow:
+    0 24px 60px rgba(92, 114, 165, 0.18),
+    0 4px 14px rgba(92, 114, 165, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(10px);
+  opacity: 0.88;
+  pointer-events: none;
+}
+
+.orb-blue {
+  top: 8%;
+  left: 6%;
+  width: 13rem;
+  height: 13rem;
+  background: radial-gradient(circle, rgba(177, 214, 255, 0.95), rgba(177, 214, 255, 0.08));
+}
+
+.orb-pink {
+  right: 8%;
+  bottom: 8%;
+  width: 12rem;
+  height: 12rem;
+  background: radial-gradient(circle, rgba(255, 196, 224, 0.95), rgba(255, 196, 224, 0.08));
+}
+
+.orb-purple {
+  top: 32%;
+  right: 18%;
+  width: 8rem;
+  height: 8rem;
+  background: radial-gradient(circle, rgba(214, 187, 255, 0.95), rgba(214, 187, 255, 0.06));
+}

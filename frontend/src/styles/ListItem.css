@@ -1,0 +1,37 @@
+label {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(129, 149, 201, 0.16);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: #2d3450;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+label:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(94, 111, 164, 0.12);
+  border-color: rgba(149, 167, 224, 0.32);
+}
+
+input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: #8b92ff;
+  flex: 0 0 auto;
+}
+
+.checked {
+  background: linear-gradient(135deg, rgba(231, 243, 255, 0.9), rgba(255, 229, 241, 0.9));
+  border-color: rgba(147, 165, 226, 0.32);
+  text-decoration: line-through;
+  color: #6b7590;
+}
