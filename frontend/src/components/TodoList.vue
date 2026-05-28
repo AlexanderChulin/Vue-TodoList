@@ -42,72 +42,69 @@ const getFromStorage = (): Item[] | [] => {
 
 }
 
-const initListItems = (): void => {
+const defaultListItems = [
 
-  if (storageItems.value?.length === 0) {
+  {
+    title: 'Crear una aplicación de lista de tareas',
+    checked: true
+  },
 
-    const listItems = [
+  {
+    title: 'Predecir el clima',
+    checked: false
+  },
 
-      {
-        title: 'Crear una aplicación de lista de tareas',
-        checked: true
-      },
+  {
+    title: 'Leer algunos cómics',
+    checked: false
+  },
 
-      {
-        title: 'Predecir el clima',
-        checked: false
-      },
+  {
+    title: 'Vamos a cocinar',
+    checked: false
+  },
 
-      {
-        title: 'Leer algunos cómics',
-        checked: false
-      },
+  {
+    title: 'Levantar pesas',
+    checked: false
+  },
 
-      {
-        title: 'Vamos a cocinar',
-        checked: false
-      },
+  {
+    title: 'Registrar mis gastos',
+    checked: false
+  },
 
-      {
-        title: 'Levantar pesas',
-        checked: false
-      },
+  {
+    title: 'Organizar una noche de juegos',
+    checked: false
+  },
 
-      {
-        title: 'Registrar mis gastos',
-        checked: false
-      },
+  {
+    title: 'Aprender un nuevo idioma',
+    checked: false
+  },
 
-      {
-        title: 'Organizar una noche de juegos',
-        checked: false
-      },
-
-      {
-        title: 'Aprender un nuevo idioma',
-        checked: false
-      },
-
-      {
-        title: 'Publicar mi trabajo'
-      }
-
-    ]
-
-    setToStorage(listItems)
-
-    storageItems.value = listItems
-
+  {
+    title: 'Publicar mi trabajo'
   }
 
-}
+]
 
 onMounted(() => {
 
-  initListItems()
+  const stored = getFromStorage()
 
-  storageItems.value =
-    getFromStorage()
+  if (stored && stored.length > 0) {
+
+    storageItems.value = stored
+
+  } else {
+
+    setToStorage(defaultListItems)
+
+    storageItems.value = defaultListItems
+
+  }
 
 })
 
@@ -174,7 +171,7 @@ const sortedList = computed(() =>
     <div class="list-meta">
 
       <p>
-        Marca las tareas completadas. Se guardan automáticamente en tu navegador.
+        Marca las tareas completadas.
       </p>
 
       <span class="count-chip">

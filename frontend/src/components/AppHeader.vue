@@ -15,9 +15,6 @@ import '../styles/AppHeader.css'
       Tareas pendientes
     </h1>
 
-    <p class="subtitle">
-      Construyendo aplicaciones web reales con Vue.js 3
-    </p>
 
   </header>
 </template>
